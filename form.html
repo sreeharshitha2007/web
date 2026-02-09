@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+<title>Student Registration Form</title>
+</head>
+<form>
+<table align="center" cellpadding="7"  style="background-color:#fde6df">
+<tr><td colspan="2"><h2 align="center">Student Registration Form</h2>
+<tr>
+<td><label for="roll">Roll no.:   </label></td>
+<td><input type="text" id="roll" name="Roll no.:"></td>
+</tr>
+<tr>
+<td><label for="sname">Student name:</label></td>
+<td><input type="text" id="sname" name="Student name:" placeholder="First name">-<input type="text" id="sname" name="Student name:" placeholder="Last name"></td>
+</tr>
+<tr>
+<td><label for="fname">Father's name:</label></td>
+<td><input type="text" id="fname" name="Father's name:"></td>
+</tr>
+<tr>
+<td><label for="date">Date of birth:</label>
+<td><input type="text" size="4" placeholder="Day" id="date" name="Date of birth:">-<input type="text" size="4" placeholder="month" id="date" name="Date of birth:">-<input type="text" size="6" placeholder="year" id="date" name="Date of birth:">(DD-MM-YYYY)</td>
+</tr>
+<tr>
+<td><label for="mobile">Mobile no.:</label></td>
+<td>+91-<input type="text" id="mobile" name="Mobile no.:" pattern="[0-9]{10}"></td>
+<tr>
+<td><label for="email">Email id:</label></td>
+<td><input type="email" id="email" name="Email id:" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+</tr>
+<tr>
+<td><label for="pass">Password:</label></td>
+<td><input type="password" id="pass" name="Password:"></td></tr>
+<tr>
+<td>Gender:</td>
+<td><input type="radio" id="gender" name="Male"><label for="gender">Male</label><input type="radio" id="gender" name="Female"><label for="gender">Female</label></td>
+</tr>
+<tr>
+<td>Department:</td>
+<td><input type="checkbox" id="dept" name="CSE"><label for="dept">CSE</label>
+<input type="checkbox" id="dept" name="IT"><label for="dept">IT</label>
+<input type="checkbox" id="dept" name="ECE"><label for="dept">ECE</label>
+<input type="checkbox" id="dept" name="Civil"><label for="dept">Civil</label>
+<input type="checkbox" id="dept" name="Mech"><label for="dept">Mech</label>
+</td></tr>
+<tr>
+<td><label for="course">Course:</label></td>
+<td><select id="course" name="Course:" placeholder="----------Select Current Course's----------">
+<option>B.Tech</option>
+<option>M.Tech</option>
+<option>BCA</option>
+<option>MCA</option>
+<option>MBA</option>
+</td></tr>
+<tr>
+<td><label for="photo">Student photo:</label></td>
+<td><input type="file" id="photo" name="Student photo:"></td>
+</tr>
+<tr>
+<td><label for="city">City:</td>
+<td><input type="text" id="city" name="City:"></td>
+</tr>
+<tr>
+<td>Address:</td>
+<td><textarea rows="4" cols="30"></textarea>
+</tr>
+<tr>
+<td colspan="2" align="center"><input type="submit" value="register"</td>
+</tr>
+</table>
+</form>
+
+</html>
